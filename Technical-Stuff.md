@@ -9,6 +9,8 @@ Tools:
 - Jekyll
 - Github
 - Mailchimp 
+- Atom
+- Google Analytics 
 
 Other tools: 
 Icon share: https://materialdesignicons.com/ 
