@@ -1,0 +1,23 @@
+Welcome to the Sustainability_Matters wiki!
+
+1. Idea generation
+2. Hypothesis : People outside of sustainability/ESG industry don't really know much about sustainability and don't have access to quality information and analysis that institutional investors have. 
+3. Idea validation : Survey monkey survey 
+4. Content generation
+4.1 Content development
+4.2 Defined scope of "sustainability" 
+4.3 Developed content tone: tested with a number of posts 
+5. Decided on platform: Jekyll 
+5.1 Installation of tools (Atom) 
+5.2 Creation of Github repository 
+6. Domain name bought - Nov 22
+7. Deployed to Github - Nov 22 
+8. Go live - Nov 22 
+9. Created Google analytics account 
+10. Developed additional features 
+10.1 Subscription page via Mailchimp - Nov 24 - 25
+10.2 Added social media sharing links - Nov 25 
+  
+
+
+
