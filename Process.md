@@ -2,7 +2,7 @@ Welcome to the Sustainability_Matters wiki!
 
 1. Idea generation
 2. Hypothesis : People outside of sustainability/ESG industry don't really know much about sustainability and don't have access to quality information and analysis that institutional investors have. 
-3. Idea validation : Survey monkey survey 
+3. Idea validation : Survey monkey survey (82 respondents)
 4. Content generation
 4.1 Content development
 4.2 Defined scope of "sustainability" 
