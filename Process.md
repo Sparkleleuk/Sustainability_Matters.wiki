@@ -17,6 +17,10 @@ Welcome to the Sustainability_Matters wiki!
 10. Developed additional features 
 10.1 Subscription page via Mailchimp - Nov 24 - 25
 10.2 Added social media sharing links - Nov 25 
+10.3 Added categories 
+10.4 Added categories per post 
+10.5 Added tagline (but screwed up the entire site) - now fixed goddamn dawg
+
   
 
 
