@@ -21,6 +21,9 @@ Welcome to the Sustainability_Matters wiki!
 10.4 Added categories per post 
 10.5 Added tagline (but screwed up the entire site) - now fixed goddamn dawg
 10.6 Added excerpts in the main page 
+11. December 2017: Worked on social media promotion: Twitter, FB, IG. Used twitter analytics. Saw an increase in twitter followers but growth is slow. 
+12. January 2018: Started using Buffer to schedule Twitter feeds.
+
 
 
   
